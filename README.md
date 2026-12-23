@@ -16,7 +16,7 @@ The following devices are supported by this integration:
 - HEA•THOR IoT
 - SOL•THOR
 
-You need **Home Assistant 2026.5** or later for this integration.
+You need **Home Assistant 2026.9** or later for this integration.
 
 ## Unsupported devices
 
